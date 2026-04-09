@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yash Chaudhary - Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <input type="checkbox" id="darkmode" />
+
+  <header>
+    <div class="logo">Yash<span>.dev</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <label for="darkmode" class="mode-toggle">
+      <i class="fas fa-sun"></i>
+      <i class="fas fa-moon"></i>
+    </label>
+  </header>
+
+  <section id="home">
+    <div class="home-content">
+      <div class="text-content">
+        <h3>Hello, I'm</h3>
+        <h1>Yash Chaudhary</h1>
+        <h2>Frontend Developer</h2>
+        <p>
+          I create beautiful, responsive user interfaces with HTML, CSS, JavaScript, and React.
+          Passionate about UI design, smooth user experiences, and clean code. Actively looking for frontend developer opportunities to build amazing digital experiences.
+        </p>
+
+        <div class="social-icons">
+          <a href="https://github.com/yashchaudhary001" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/yash-chaudhary-323172235" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://twitter.com/@yash_chaudharyy" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.instagram.com/_yashchaudhary_7" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+
+        <a href="https://drive.google.com/file/d/1aR2pVFXl7ebm9P4RckH0yNCujk8yY2T3/view?usp=drive_link"
+          class="btn-download">Download Resume</a>
+      </div>
+      <div class="profile-pic">
+        <img src="pic.jpeg" alt="Profile Picture" />
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+      <div class="about-image">
+        <img src="pic.jpeg" alt="About Image" />
+      </div>
+      <div class="about-text">
+        <h3>Frontend Developer</h3>
+        <p>
+          I'm a frontend developer passionate about creating responsive, user-friendly interfaces that deliver excellent user experiences. With expertise in HTML, CSS, JavaScript, and React, I specialize in building interactive web applications with clean code and modern design principles. I focus on responsive design, accessibility, and performance optimization to create interfaces that users love.
+        </p>
+        <p>
+          My development journey has equipped me with strong skills in DOM manipulation, ES6 JavaScript, React components and hooks, and responsive design patterns. I'm actively seeking opportunities to join a dynamic team where I can contribute my frontend expertise and continue growing my skills in modern web technologies.
+        </p>
+        <button class="btn-read">Read More</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-container">
+      <div class="skill-box">
+        <div class="skill-info">
+          <span>HTML</span>
+          <span>90%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress html"></div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <div class="skill-info">
+          <span>CSS</span>
+          <span>75%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress css"></div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <div class="skill-info">
+          <span>JavaScript</span>
+          <span>65%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress js"></div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <div class="skill-info">
+          <span>React</span>
+          <span>77%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress react"></div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <div class="skill-info">
+          <span>Node.js</span>
+          <span>65%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress node"></div>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <div class="skill-info">
+          <span>Python</span>
+          <span>70%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress python"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">My Certifications</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <i class="fab fa-html5"></i>
+        <h3>HTML & CSS Certification</h3>
+        <p>
+          Comprehensive certification in semantic HTML, modern CSS layouts (Flexbox, Grid), responsive design, and accessibility standards for building solid foundations
+        </p>
+        <a href="#certificate1" class="cert-btn">View Certificate</a>
+      </div>
+
+      <div class="service-card">
+        <i class="fab fa-js"></i>
+        <h3>JavaScript Certification</h3>
+        <p>
+          Advanced JavaScript fundamentals covering ES6+, DOM manipulation, event handling, asynchronous programming, and modern JavaScript practices
+        </p>
+        <a href="#certificate2" class="cert-btn">View Certificate</a>
+      </div>
+
+      <div class="service-card">
+        <i class="fab fa-react"></i>
+        <h3>React Certification</h3>
+        <p>
+          Advanced React certification covering components, hooks, state management, props drilling solutions, and building interactive user interfaces
+        </p>
+        <a href="#certificate3" class="cert-btn">View Certificate</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img class="project-image"
+          src="tic-tac-toe.png"
+          alt="Tic Tac Toe Game" />
+        <div class="project-overlay">
+          <h3>Tic Tac Toe Game</h3>
+          <p>Interactive game built with HTML, CSS, and JavaScript. Features player vs player gameplay, real-time score tracking, and responsive UI design</p>
+          <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img
+            src="rock-paper-scissors.png"
+            alt="Rock Paper Scissors Game" />
+          <div class="project-overlay">
+            <h3>Rock Paper Scissors Game</h3>
+            <p>Built with HTML, CSS, and JavaScript featuring smooth animations, dynamic score display, and fully responsive interface across devices</p>
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img
+            src="portfolio.png"
+            alt="Personal Portfolio Website" />
+          <div class="project-overlay">
+            <h3>Portfolio Website</h3>
+            <p>Built with HTML, CSS, and JavaScript featuring dark mode toggle, smooth scroll animations, fully responsive design, and clean modern interface</p>
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-container">
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 Yash Chaudhary. All rights reserved.</p>
+      <div class="footer-buttons">
+        <a href="tel:8979709647" class="footer-btn"><i class="fas fa-phone"></i> Call Me</a>
+        <a href="yashchaudhary696@gmail.com" class="footer-btn"><i class="fas fa-envelope"></i> Email Me</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="certificate1" class="cert-modal">
+    <div class="cert-content">
+      <a href="#" class="cert-close">&times;</a>
+      <h3>HTML & CSS Certification</h3>
+      <p>Comprehensive certification in semantic HTML5, modern CSS layouts including Flexbox and CSS Grid, responsive design principles, media queries, and accessibility standards (WCAG). This certification validates expertise in creating well-structured, accessible, and visually appealing web pages.</p>
+    </div>
+  </div>
+
+  <div id="certificate2" class="cert-modal">
+    <div class="cert-content">
+      <a href="#" class="cert-close">&times;</a>
+      <h3>JavaScript Certification</h3>
+      <p>Advanced JavaScript certification covering ES6+ syntax, DOM manipulation, event handling, asynchronous programming, fetch API, callbacks, promises, and async/await. This certification validates proficiency in writing modern, efficient JavaScript code for interactive web applications.</p>
+    </div>
+  </div>
+
+  <div id="certificate3" class="cert-modal">
+    <div class="cert-content">
+      <a href="#" class="cert-close">&times;</a>
+      <h3>React Certification</h3>
+      <p>Advanced React certification covering functional components, React hooks (useState, useEffect, useContext), component composition, props management, state management patterns, and building interactive user interfaces. This certification demonstrates expertise in modern React development practices.</p>
+    </div>
+  </div>
+</body>
+
+</html>
